@@ -13,6 +13,7 @@ We use _Prettier_ along with _ESlint_ to keep our code well formatted. We also h
 
 ```
 package.json
+webpack.config.json
 ...
 
 src/
