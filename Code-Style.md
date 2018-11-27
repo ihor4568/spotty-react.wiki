@@ -12,6 +12,9 @@ We use _Prettier_ along with _ESlint_ to keep our code well formatted. We also h
 ### Directory structure
 
 ```
+package.json
+...
+
 src/
   store/
     actionCreators/
@@ -38,7 +41,5 @@ src/
 
   config.sample.js
   index.js
-
-package.json
 
 ```
