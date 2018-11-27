@@ -1,0 +1,1 @@
+Here you can find code style rules we try to keep while writing code for this project.
