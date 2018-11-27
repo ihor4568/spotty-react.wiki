@@ -1,10 +1,10 @@
 Here you can find code style rules we try to keep while writing code for this project.
 
-### 1: Code convention
+### 1 Code convention
 
 We use Prettier along with ESlint to keep our code well formatted. We also have precommit hooks that format code and do not allow to commit if code contains lint errors.
 
-### 2: File naming
+### 2 File and entity naming
 
-* Components. File name should be the same as component name. It should start from Uppercase letter. E.g 'AppBar.js'.
-* Services. File name should match service name. Service name should start with Uppercase letter. It should end up with `Service`. E.g. `FirebaseService.js`.
+* _Components_. File name should be the same as component name. It should start from Uppercase letter. E.g 'AppBar.js' for `class AppBar extends Component`.
+* _Services_. File name should match service name. Service name should start with Uppercase letter. It should end up with `Service`. E.g. `FirebaseService.js` for `class FirebaseService`. Service methods should typically be static.
