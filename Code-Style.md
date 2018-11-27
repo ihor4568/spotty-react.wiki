@@ -18,10 +18,12 @@ src/
     reducers/
     actionTypes.js
     index.js
+
   services/
     FirebaseService.js
     OtherService.js
     ...
+
   components/
     page1/
       Page1.js
@@ -33,8 +35,10 @@ src/
       SomeSharedThing.js
       ...
     App.js
+
   config.sample.js
   index.js
+
 package.json
 
 ```
