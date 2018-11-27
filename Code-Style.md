@@ -2,7 +2,7 @@ Here you can find code style rules we try to keep while writing code for this pr
 
 ### 1 Code convention
 
-We use Prettier along with ESlint to keep our code well formatted. We also have precommit hooks that format code and do not allow to commit if code contains lint errors.
+We use _Prettier_ along with _ESlint_ to keep our code well formatted. We also have _precommit hooks_ that format code and do not allow to commit if code contains lint errors.
 
 ### 2 File and entity naming
 
