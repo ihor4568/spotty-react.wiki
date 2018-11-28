@@ -24,7 +24,15 @@ webpack.config.json
 src/
   store/
     actionCreators/
+      entity1.js
+      entity2.js
+      ...
+
     reducers/
+      entity1.js
+      entity2.js
+      ...
+
     actionTypes.js
     index.js
 
