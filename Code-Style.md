@@ -6,6 +6,7 @@ We use _Prettier_ along with _ESlint_ to keep our code well formatted. We also h
 
 * _Variables/Local constants_. They are written in camelCase starting with lowercase letter. E.g. `const someNiceConstant` and `let niceVariable`.
 * _Global constants_. They are written with all UPPERCASE letters separated by underscore. E.g. `const SOME_GLOBAL_CONSTANT`.
+* _Class names_. Are written starting with Uppercase letter in camelCase. E.g. `class SomeClassName`.
 
 ### File and entity naming
 
