@@ -2,7 +2,9 @@ Here you can find code style rules we try to keep while writing code for this pr
 
 ### Code convention
 
-We use _Prettier_ along with _ESlint_ to keep our code well formatted. We also have _precommit hooks_ that format code and do not allow to commit if code contains lint errors.
+We use _Prettier_ along with _ESlint_ to keep our code well formatted. We also have _precommit hooks_ that format code and do not allow to commit if code contains lint errors. Also:
+
+* _Variables/Local constants_. They are written in camelCase starting with lowercase letter. E.g. `const someNiceConstant` and `let niceVariable`.
 
 ### File and entity naming
 
